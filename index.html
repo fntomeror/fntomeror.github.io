@@ -1,0 +1,1147 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>波波影视_免费观看电视剧_高清正版影视平台</title>
+<meta name="description" content="波波影视官方网站，专注为用户提供免费观看电视剧、高清正版影视内容的视频品牌平台，深耕内容生态，汇聚创作者与品质剧集，打造值得信赖的在线观影社区。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e5484d'/%3E%3Cpath d='M24 18l22 14-22 14z' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#16181d;
+    --ink-soft:#3c4048;
+    --muted:#6b7280;
+    --line:#e5e7eb;
+    --bg:#ffffff;
+    --bg-soft:#f6f7f9;
+    --brand:#e5484d;
+    --brand-deep:#c32227;
+    --accent:#111318;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(16,18,24,.08);
+    --head-h:104px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  h1,h2,h3,h4{margin:0;line-height:1.3;letter-spacing:.2px;}
+  p{margin:0 0 12px;}
+  ul{margin:0;padding:0;list-style:none;}
+  button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit;}
+  .wrap{width:min(1180px,calc(100% - 40px));margin:0 auto;}
+  section{scroll-margin-top:calc(var(--head-h) + 18px);}
+
+  /* 吸顶区：公告条 + 页头 */
+  .sticky-top{position:sticky;top:0;z-index:60;}
+  .notice{
+    background:linear-gradient(90deg,#16181d,#2b2f38 55%,#3a1015);
+    color:#f4f5f7;
+    font-size:13.5px;
+  }
+  .notice .wrap{display:flex;gap:12px;align-items:center;min-height:38px;padding:6px 0;flex-wrap:wrap;}
+  .notice .tag{
+    background:var(--brand);color:#fff;font-size:11.5px;padding:2px 8px;border-radius:99px;letter-spacing:.5px;white-space:nowrap;
+  }
+  .notice strong{color:#ffd9a1;font-weight:600;}
+  .notice .nlist{display:flex;gap:18px;flex-wrap:wrap;opacity:.92;}
+  .notice .nlist span{white-space:nowrap;}
+  .header{
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header .wrap{display:flex;align-items:center;gap:22px;min-height:64px;}
+  .logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:20px;letter-spacing:.5px;}
+  .logo .mark{
+    width:32px;height:32px;border-radius:9px;background:var(--brand);
+    display:grid;place-items:center;color:#fff;font-size:13px;font-weight:900;
+  }
+  .logo em{font-style:normal;color:var(--brand);}
+  nav.mainnav{display:flex;gap:4px;margin-left:6px;}
+  nav.mainnav a{
+    padding:8px 12px;border-radius:9px;font-size:14.5px;color:var(--ink-soft);font-weight:500;
+    transition:.18s;
+  }
+  nav.mainnav a:hover{background:#fdeced;color:var(--brand-deep);}
+  .searchbox{
+    margin-left:auto;display:flex;align-items:center;gap:8px;
+    background:var(--bg-soft);border:1px solid var(--line);border-radius:99px;padding:5px 6px 5px 14px;
+    width:270px;transition:.2s;
+  }
+  .searchbox:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(229,72,77,.12);background:#fff;}
+  .searchbox input{border:0;background:none;outline:none;font-size:14px;width:100%;color:var(--ink);}
+  .searchbox button{
+    background:var(--brand);color:#fff;border-radius:99px;padding:5px 13px;font-size:13px;
+  }
+  .search-hint{font-size:12.5px;color:var(--brand-deep);min-height:0;}
+  .search-tip{
+    position:absolute;background:#fff;border:1px solid var(--line);border-radius:12px;
+    box-shadow:var(--shadow);padding:8px;width:290px;margin-top:6px;display:none;
+  }
+  .search-tip.show{display:block;}
+  .search-tip span{display:block;padding:7px 10px;border-radius:8px;font-size:13.5px;color:var(--ink-soft);}
+  .search-tip span:hover{background:#fdeced;color:var(--brand-deep);}
+  .burger{display:none;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);place-items:center;}
+  .burger span{display:block;width:18px;height:2px;background:var(--ink);position:relative;}
+  .burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink);}
+  .burger span::before{top:-6px;}
+  .burger span::after{top:6px;}
+  .mobile-panel{display:none;border-top:1px solid var(--line);background:#fff;padding:8px 0 14px;}
+  .mobile-panel.open{display:block;}
+  .mobile-panel a{display:block;padding:11px 4px;font-size:15px;border-bottom:1px dashed var(--line);color:var(--ink-soft);}
+
+  /* HERO 5:5 大幅图文 */
+  .hero{padding:52px 0 46px;background:
+    radial-gradient(1100px 380px at 88% -10%,rgba(229,72,77,.10),transparent 60%),
+    linear-gradient(#fff,#fbfbfc);}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:42px;align-items:center;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:1.6px;color:var(--brand-deep);
+    background:#fdeced;border:1px solid #f7cdcf;padding:5px 12px;border-radius:99px;font-weight:600;
+  }
+  .hero h1{font-size:clamp(30px,3.6vw,46px);margin:18px 0 14px;letter-spacing:.5px;}
+  .hero h1 mark{background:none;color:var(--brand);}
+  .hero .lede{font-size:16px;color:var(--ink-soft);max-width:34em;}
+  .intro-box{
+    margin-top:20px;border-left:3px solid var(--brand);padding:4px 0 4px 16px;color:var(--muted);font-size:14.5px;
+  }
+  .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:26px 0 24px;}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:0 4px 14px rgba(16,18,24,.04);}
+  .stat b{display:block;font-size:26px;color:var(--brand-deep);letter-spacing:.5px;line-height:1.2;}
+  .stat span{font-size:12.5px;color:var(--muted);}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;}
+  .btn{
+    display:inline-flex;align-items:center;gap:7px;border-radius:11px;padding:11px 20px;font-size:14.5px;font-weight:600;
+    transition:.18s;border:1px solid transparent;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(229,72,77,.24);}
+  .btn-primary:hover{background:var(--brand-deep);transform:translateY(-1px);}
+  .btn-ghost{border-color:var(--line);background:#fff;color:var(--ink-soft);}
+  .btn-ghost:hover{border-color:#c9ccd3;background:var(--bg-soft);}
+  .hero-art{position:relative;border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(16,18,24,.18);}
+  .hero-art img{width:100%;aspect-ratio:16/11;object-fit:cover;}
+  .hero-art .badge{
+    position:absolute;left:14px;top:14px;background:rgba(17,19,24,.82);color:#fff;font-size:12px;
+    padding:6px 12px;border-radius:99px;backdrop-filter:blur(4px);letter-spacing:.5px;
+  }
+  .hero-art .caption{
+    position:absolute;left:0;right:0;bottom:0;padding:16px 18px;
+    background:linear-gradient(transparent,rgba(12,14,18,.86));color:#fff;font-size:13.5px;
+  }
+  .hero-art .caption b{display:block;font-size:15px;margin-bottom:2px;}
+
+  /* 通用段落 */
+  .sec{padding:46px 0;}
+  .sec-alt{background:var(--bg-soft);}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:24px;flex-wrap:wrap;}
+  .sec-head h2{font-size:clamp(22px,2.4vw,29px);}
+  .sec-head .sub{font-size:14px;color:var(--muted);max-width:46em;margin-top:6px;}
+  .sec-head .more{font-size:13.5px;color:var(--brand-deep);font-weight:600;white-space:nowrap;}
+  .kicker{font-size:12px;letter-spacing:2px;color:var(--brand);font-weight:700;margin-bottom:6px;}
+
+  /* 焦点大图 + 文字列表（视频区：一幅重点大图与文字列表） */
+  .focus-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:32px;align-items:start;}
+  .focus-card{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow);}
+  .focus-card .thumb{position:relative;}
+  .focus-card img{width:100%;aspect-ratio:16/9;object-fit:cover;}
+  .play{
+    position:absolute;inset:0;display:grid;place-items:center;
+  }
+  .play i{
+    width:58px;height:58px;border-radius:50%;background:rgba(255,255,255,.92);
+    display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.25);font-style:normal;
+    color:var(--brand);font-size:18px;padding-left:4px;transition:.2s;
+  }
+  .focus-card:hover .play i{transform:scale(1.08);background:#fff;}
+  .focus-body{padding:18px 20px 20px;}
+  .focus-body h3{font-size:19px;margin-bottom:8px;}
+  .focus-body p{font-size:14px;color:var(--muted);margin-bottom:12px;}
+  .tagline{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;}
+  .chip{font-size:11.5px;padding:3px 9px;border-radius:99px;background:#f1f2f5;color:var(--ink-soft);}
+  .chip.hot{background:#fdeced;color:var(--brand-deep);}
+  .meta{font-size:12.5px;color:var(--muted);display:flex;gap:14px;flex-wrap:wrap;}
+  .ops{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;}
+  .op{
+    font-size:12.5px;border:1px solid var(--line);border-radius:99px;padding:5px 12px;color:var(--ink-soft);
+    display:inline-flex;align-items:center;gap:6px;background:#fff;transition:.16s;
+  }
+  .op:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .op.on{background:#fdeced;border-color:#f6b8bb;color:var(--brand-deep);}
+
+  .videolist{display:flex;flex-direction:column;gap:2px;}
+  .vid{
+    padding:15px 16px;border-radius:12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 16px;
+    border:1px solid transparent;transition:.16s;
+  }
+  .vid:hover{background:#fff;border-color:var(--line);box-shadow:0 6px 18px rgba(16,18,24,.06);}
+  .vid h3{font-size:15.5px;margin-bottom:5px;}
+  .vid p{font-size:13px;color:var(--muted);margin:0 0 6px;}
+  .vid .idx{font-size:12px;color:#b7bcc5;font-weight:700;letter-spacing:1px;}
+  .vid .playnum{font-size:12.5px;color:var(--brand-deep);font-weight:600;white-space:nowrap;align-self:center;}
+
+  /* 关键词解析 */
+  .parse-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:36px;align-items:start;}
+  .parse-grid h3{font-size:17.5px;margin:22px 0 8px;padding-left:12px;border-left:3px solid var(--brand);}
+  .parse-grid h3:first-child{margin-top:0;}
+  .parse-grid p{font-size:14.5px;color:var(--ink-soft);text-align:justify;}
+  .aside-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);
+  }
+  .aside-card h3{font-size:15.5px;margin-bottom:12px;}
+  .bar-row{margin-bottom:13px;}
+  .bar-row .lab{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);margin-bottom:5px;}
+  .bar{height:7px;border-radius:99px;background:#eef0f3;overflow:hidden;}
+  .bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--brand),#f09d6a);}
+  .note{font-size:12.5px;color:var(--muted);margin-top:12px;border-top:1px dashed var(--line);padding-top:12px;}
+
+  /* 专题 */
+  .topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
+  .topic{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;
+    transition:.2s;box-shadow:0 4px 16px rgba(16,18,24,.04);
+  }
+  .topic:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(16,18,24,.09);border-color:#f3c2c4;}
+  .topic .status{font-size:11.5px;padding:3px 9px;border-radius:99px;background:#eef7ef;color:#2f7a44;align-self:flex-start;margin-bottom:12px;}
+  .topic .status.live{background:#fdeced;color:var(--brand-deep);}
+  .topic h3{font-size:17px;margin-bottom:8px;}
+  .topic > p{font-size:13.5px;color:var(--muted);margin-bottom:14px;}
+  .topic ul{margin-top:auto;display:flex;flex-direction:column;gap:8px;}
+  .topic li{font-size:13px;color:var(--ink-soft);padding-left:15px;position:relative;}
+  .topic li::before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--brand);}
+  .topic li small{color:#9aa1ab;}
+
+  /* 作者：单行作者名录 */
+  .authors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;}
+  .author{
+    border:1px solid var(--line);border-radius:var(--radius);background:#fff;padding:18px;display:flex;gap:13px;
+    transition:.2s;
+  }
+  .author:hover{box-shadow:0 14px 30px rgba(16,18,24,.08);transform:translateY(-2px);}
+  .avatar{
+    width:46px;height:46px;border-radius:50%;flex:0 0 46px;display:grid;place-items:center;font-weight:800;color:#fff;font-size:16px;
+  }
+  .a1{background:linear-gradient(135deg,#e5484d,#f0915a);}
+  .a2{background:linear-gradient(135deg,#3f7bd9,#69c0d8);}
+  .a3{background:linear-gradient(135deg,#7b5cd6,#c07edb);}
+  .a4{background:linear-gradient(135deg,#2f8a5e,#8fc46a);}
+  .author h3{font-size:15px;margin-bottom:2px;}
+  .author .field{font-size:12px;color:var(--brand-deep);margin-bottom:6px;}
+  .author p{font-size:12.5px;color:var(--muted);margin:6px 0 0;line-height:1.65;}
+  .author .nums{font-size:11.5px;color:#9aa1ab;display:flex;gap:10px;margin-top:8px;}
+  .author .link{font-size:12px;color:var(--brand-deep);font-weight:600;margin-top:8px;display:inline-block;}
+  .author-body{min-width:0;}
+
+  /* 评论：双列短评 */
+  .cmt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
+  .cmt{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:flex;gap:12px;
+  }
+  .cmt .avatar{width:38px;height:38px;flex:0 0 38px;font-size:13px;}
+  .cmt h4{font-size:13.5px;margin-bottom:3px;}
+  .cmt .stars{color:#f0915a;font-size:12px;letter-spacing:1px;}
+  .cmt p{font-size:13.5px;color:var(--ink-soft);margin:6px 0 0;}
+  .cmt .time{font-size:11.5px;color:#a5abb4;margin-top:8px;}
+  .score-sum{
+    display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:20px;align-items:center;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin-bottom:22px;
+  }
+  .score-big{text-align:center;padding-right:20px;border-right:1px solid var(--line);}
+  .score-big b{font-size:38px;color:var(--brand-deep);line-height:1;}
+  .score-big span{display:block;font-size:12px;color:var(--muted);margin-top:6px;}
+  .score-item{font-size:12.5px;color:var(--muted);}
+  .score-item .bar{margin-top:6px;}
+
+  /* 图文索引 */
+  .index-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
+  .idx-card{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff;}
+  .idx-card img{width:100%;aspect-ratio:16/9;object-fit:cover;}
+  .idx-card div{padding:14px 16px 16px;}
+  .idx-card h3{font-size:15px;margin-bottom:6px;}
+  .idx-card p{font-size:13px;color:var(--muted);margin:0;}
+
+  /* 辅助区 */
+  .aux-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:start;}
+  .aux-card{border:1px solid var(--line);border-radius:var(--radius);background:#fff;padding:20px;}
+  .aux-card h3{font-size:16px;margin-bottom:14px;}
+  .news li{padding:11px 0;border-bottom:1px dashed var(--line);}
+  .news li:last-child{border-bottom:0;padding-bottom:0;}
+  .news h4{font-size:14px;font-weight:600;margin-bottom:3px;}
+  .news p{font-size:12.5px;color:var(--muted);margin:0;}
+  .news time{font-size:11.5px;color:#a5abb4;}
+  details{border-bottom:1px dashed var(--line);padding:10px 0;}
+  details:last-child{border-bottom:0;}
+  summary{
+    font-size:14px;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px;
+    color:var(--ink-soft);
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{content:"+";color:var(--brand);font-weight:700;}
+  details[open] summary::after{content:"−";}
+  details p{font-size:13px;color:var(--muted);margin:8px 0 0;}
+  .partners{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+  .partner{
+    border:1px solid var(--line);border-radius:10px;padding:12px;font-size:13px;color:var(--ink-soft);
+    display:flex;align-items:center;gap:9px;background:var(--bg-soft);
+  }
+  .partner i{width:8px;height:8px;border-radius:2px;background:var(--brand);font-style:normal;flex:0 0 8px;}
+  .submit-line{margin-top:14px;font-size:13px;color:var(--muted);}
+
+  /* 页脚 */
+  footer{background:#14161b;color:#c8ccd4;padding:48px 0 24px;font-size:13.5px;}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px;padding-bottom:30px;border-bottom:1px solid #262a32;}
+  .foot-brand .logo{color:#fff;margin-bottom:12px;}
+  .foot-brand p{color:#8f96a3;font-size:13px;max-width:32em;}
+  .foot-col h4{color:#fff;font-size:13.5px;margin-bottom:12px;letter-spacing:1px;}
+  .foot-col a{display:block;color:#8f96a3;font-size:13px;padding:4px 0;}
+  .foot-col a:hover{color:#fff;}
+  .foot-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:20px;color:#7a818e;font-size:12.5px;}
+
+  /* Toast & 弹窗 */
+  .toast{
+    position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#1c1f26;color:#fff;
+    padding:11px 20px;border-radius:99px;font-size:13.5px;opacity:0;pointer-events:none;transition:.25s;z-index:200;
+    box-shadow:0 12px 30px rgba(0,0,0,.28);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(12,14,18,.55);display:none;place-items:center;z-index:150;padding:20px;
+  }
+  .modal-mask.show{display:grid;}
+  .modal{
+    background:#fff;border-radius:18px;max-width:480px;width:100%;padding:26px;box-shadow:0 30px 70px rgba(0,0,0,.3);
+    max-height:86vh;overflow:auto;
+  }
+  .modal h3{font-size:18px;margin-bottom:6px;}
+  .modal p{font-size:13.5px;color:var(--muted);}
+  .modal .close{float:right;font-size:20px;color:#9aa1ab;line-height:1;}
+  .modal label{display:block;font-size:12.5px;color:var(--ink-soft);margin:14px 0 5px;}
+  .modal input,.modal textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px;font-family:inherit;
+    outline:none;background:var(--bg-soft);
+  }
+  .modal textarea{min-height:90px;resize:vertical;}
+  .modal input:focus,.modal textarea:focus{border-color:var(--brand);background:#fff;}
+  .modal .btn{margin-top:18px;width:100%;justify-content:center;}
+
+  .totop{
+    position:fixed;right:22px;bottom:24px;width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff;
+    display:grid;place-items:center;box-shadow:0 10px 24px rgba(229,72,77,.35);opacity:0;pointer-events:none;transition:.25s;
+    z-index:90;font-size:17px;
+  }
+  .totop.show{opacity:1;pointer-events:auto;}
+
+  @media (max-width:1024px){
+    .hero-grid,.focus-grid,.parse-grid{grid-template-columns:minmax(0,1fr);}
+    .authors{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .topic-grid,.index-grid,.aux-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+    nav.mainnav{display:none;}
+    .burger{display:grid;}
+    .searchbox{width:210px;}
+    .score-sum{grid-template-columns:auto repeat(2,minmax(0,1fr));}
+  }
+  @media (max-width:720px){
+    :root{--head-h:132px;}
+    .wrap{width:calc(100% - 28px);}
+    .hero{padding:34px 0 30px;}
+    .hero-grid{gap:26px;}
+    .stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;}
+    .stat{padding:10px 11px;}
+    .stat b{font-size:20px;}
+    .searchbox{display:none;}
+    .authors,.topic-grid,.index-grid,.aux-grid,.cmt-grid,.topic-grid,.foot-grid{grid-template-columns:minmax(0,1fr);}
+    .score-sum{grid-template-columns:minmax(0,1fr);text-align:left;}
+    .score-big{border-right:0;border-bottom:1px solid var(--line);padding:0 0 14px;text-align:left;}
+    .score-sum{gap:12px;}
+    .sec{padding:34px 0;}
+    .notice .nlist{gap:12px;}
+    .vid{grid-template-columns:minmax(0,1fr);}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶：公告条 + 页头 -->
+<div class="sticky-top">
+  <div class="notice">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <strong>波波影视内容更新：</strong>
+      <div class="nlist">
+        <span>新增《长夜回声》全 24 集高清正版上线</span>
+        <span>创作者激励计划第 6 期开放报名</span>
+        <span>「城市漫游」短片征集投稿通道开启</span>
+      </div>
+    </div>
+  </div>
+  <header class="header">
+    <div class="wrap">
+      <a class="logo" href="#top"><span class="mark">波</span>波波<em>影视</em></a>
+      <nav class="mainnav">
+        <a href="#videos">剧集</a>
+        <a href="#parse">平台解读</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#reviews">口碑</a>
+        <a href="#aux">帮助中心</a>
+      </nav>
+      <div class="searchbox" style="position:relative;">
+        <input id="searchInput" type="search" placeholder="搜索剧名 / 创作者 / 专题" aria-label="站内搜索">
+        <button type="button" id="searchBtn">搜索</button>
+        <div class="search-tip" id="searchTip"></div>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航"><span></span></button>
+    </div>
+    <div class="mobile-panel" id="mobilePanel">
+      <div class="wrap">
+        <a href="#videos">剧集推荐</a>
+        <a href="#parse">平台解读</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者矩阵</a>
+        <a href="#reviews">用户口碑</a>
+        <a href="#aux">企业动态与帮助</a>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 品牌首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">BOBO MEDIA · 官方网站</span>
+        <h1>波波影视：免费观看电视剧的<mark>高清正版</mark>视频品牌平台</h1>
+        <p class="lede">作为持续运营的原创视频平台，波波影视以电视剧为核心，为观众与企业搭建立体内容生态：高清正版剧集、创作者短剧、专题企划与社区讨论，在同一处交汇。</p>
+        <div class="intro-box">
+          波波影视官方网站聚焦“免费观看电视剧”这一核心需求，深耕影视内容垂直领域，与多家制作机构、独立创作者长期协作，构建从版权引进、内容自制到社区互动的完整链路。平台坚持正版、高清、专业的选片标准，以用户至上为原则，用值得信赖的内容生态陪伴每一次观看。
+        </div>
+        <div class="stats">
+          <div class="stat"><b data-count="12800">0</b><span>正版剧集总量（集）</span></div>
+          <div class="stat"><b data-count="360">0</b><span>合作创作者（位）</span></div>
+          <div class="stat"><b data-count="97">0</b><span>用户口碑满意度（%）</span></div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">立即观看剧集</a>
+          <a class="btn btn-ghost" href="#topics">查看专题企划</a>
+          <button class="btn btn-ghost" type="button" data-modal="submitModal">创作者投稿报名</button>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 550'%3E%3Cdefs%3E%3ClinearGradient id='bg1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23131519'/%3E%3Cstop offset='1' stop-color='%23301a20'/%3E%3C/linearGradient%3E%3ClinearGradient id='gl' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23e5484d' stop-opacity='.85'/%3E%3Cstop offset='1' stop-color='%23e5484d' stop-opacity='0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='550' fill='url(%23bg1)'/%3E%3Ccircle cx='640' cy='140' r='150' fill='url(%23gl)'/%3E%3Ccircle cx='640' cy='140' r='70' fill='%23f0915a' opacity='.55'/%3E%3Crect x='70' y='250' width='330' height='200' rx='14' fill='%23f6f2ec'/%3E%3Crect x='96' y='278' width='180' height='12' rx='6' fill='%23c32227' opacity='.85'/%3E%3Crect x='96' y='304' width='260' height='9' rx='4' fill='%23a9a39a'/%3E%3Crect x='96' y='324' width='220' height='9' rx='4' fill='%23a9a39a'/%3E%3Crect x='96' y='356' width='120' height='62' rx='8' fill='%23e5484d' opacity='.2'/%3E%3Crect x='228' y='356' width='120' height='62' rx='8' fill='%23131519' opacity='.12'/%3E%3Cpath d='M470 300 L620 200 L700 260 L560 380 Z' fill='%23f6f2ec' opacity='.14'/%3E%3Cpath d='M470 420 L660 330 L740 390 L560 480 Z' fill='%23e5484d' opacity='.22'/%3E%3Ccircle cx='330' cy='120' r='42' fill='%23f0915a' opacity='.5'/%3E%3Crect x='0' y='500' width='800' height='50' fill='%230e1014' opacity='.6'/%3E%3C/svg%3E" alt="波波影视官方网站首页主视觉，代表高清正版电视剧与创作者内容生态" width="800" height="550">
+        <span class="badge">本期主推 · 高清正版</span>
+        <div class="caption">
+          <b>《长夜回声》全 24 集</b>
+          都市悬疑 · 每周三、五更新 · 官方发布
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 视频内容：一幅重点大图与文字列表 -->
+  <section class="sec" id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">FEATURED</div>
+          <h2>免费观看电视剧精选：本期重点与热门条目</h2>
+          <div class="sub">波波影视以品质为先，从正版剧集池中挑出本期值得一看的内容，重点条目配封面，其余以文字索引呈现，方便快速进入。</div>
+        </div>
+        <a class="more" href="#topics">全部专题 →</a>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-card">
+          <div class="thumb">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='f1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231b2029'/%3E%3Cstop offset='1' stop-color='%2338424f'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23f1)'/%3E%3Ccircle cx='600' cy='110' r='95' fill='%23f2e8d5' opacity='.16'/%3E%3Crect x='80' y='150' width='250' height='20' rx='10' fill='%23e5484d'/%3E%3Crect x='80' y='190' width='380' height='12' rx='6' fill='%23f2e8d5' opacity='.5'/%3E%3Crect x='80' y='216' width='300' height='12' rx='6' fill='%23f2e8d5' opacity='.32'/%3E%3Cpath d='M80 320 L260 250 L340 300 L200 380 Z' fill='%23f2e8d5' opacity='.12'/%3E%3Crect x='520' y='230' width='200' height='130' rx='10' fill='%230e1014' opacity='.55'/%3E%3Ccircle cx='620' cy='295' r='26' fill='%23e5484d' opacity='.7'/%3E%3C/svg%3E" alt="《长夜回声》剧集封面，都市悬疑题材的夜晚城市构图" width="800" height="450">
+            <span class="play"><i>▶</i></span>
+          </div>
+          <div class="focus-body">
+            <div class="tagline">
+              <span class="chip hot">本期焦点</span>
+              <span class="chip">都市悬疑</span>
+              <span class="chip">高清正版</span>
+            </div>
+            <h3>《长夜回声》：一桩旧案与三座城市的回声</h3>
+            <p>波波影视独家引进的原创悬疑剧集，以二十四集的篇幅讲述一名调查记者重返故乡的追寻。全片采用实景拍摄，夜景调色克制，适合喜欢慢节奏叙事的观众。</p>
+            <div class="meta"><span>导演：陆行舟</span><span>播放 128.6 万</span><span>收藏 3.2 万</span></div>
+            <div class="ops">
+              <button class="op" type="button" data-like>♡ 点赞 <b>1.8万</b></button>
+              <button class="op" type="button" data-fav>☆ 收藏</button>
+              <button class="op" type="button" data-copy>复制链接</button>
+              <button class="op" type="button" data-modal="submitModal">我要投稿</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="videolist">
+          <article class="vid">
+            <div>
+              <h3>《烟火人间》第 1 集：凌晨四点的早餐铺</h3>
+              <p>城市探索与在地文化的交界，记录一个开了二十年的早餐铺与它的常客。</p>
+              <div class="tagline"><span class="chip">城市探索</span><span class="chip">日常记录</span></div>
+            </div>
+            <div class="playnum">▶ 86.2 万</div>
+          </article>
+          <article class="vid">
+            <div>
+              <h3>《剪辑手记》：三分钟讲清悬疑剧的节奏控制</h3>
+              <p>创作者「剪影阿岚」的教程干货，从镜头长度到音乐落点，给出可复用的剪辑思路。</p>
+              <div class="tagline"><span class="chip">教程干货</span><span class="chip">创作幕后</span></div>
+            </div>
+            <div class="playnum">▶ 42.7 万</div>
+          </article>
+          <article class="vid">
+            <div>
+              <h3>《老片重看》：被低估的九十年代家庭剧</h3>
+              <p>影评人视角的深度测评，拆解剧本结构与表演细节，适合二次观看。</p>
+              <div class="tagline"><span class="chip">深度测评</span><span class="chip">文化访谈</span></div>
+            </div>
+            <div class="playnum">▶ 31.5 万</div>
+          </article>
+          <article class="vid">
+            <div>
+              <h3>《幕后灯》第 4 期：剧组美术如何搭出一条老街</h3>
+              <p>探班式记录，从置景到道具，呈现原创剧集制作的真实流程。</p>
+              <div class="tagline"><span class="chip">创作幕后</span><span class="chip">人物访谈</span></div>
+            </div>
+            <div class="playnum">▶ 27.9 万</div>
+          </article>
+          <article class="vid">
+            <div>
+              <h3>《一日一景》：把公司楼下的转角拍成电影感</h3>
+              <p>实用技巧向短片，讲解自然光、构图与运镜，普通手机也能完成。</p>
+              <div class="tagline"><span class="chip">实用技巧</span><span class="chip">创意影像</span></div>
+            </div>
+            <div class="playnum">▶ 19.4 万</div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词解析 -->
+  <section class="sec sec-alt" id="parse">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">PLATFORM</div>
+          <h2>关于“免费观看电视剧”：波波影视的内容解析</h2>
+          <div class="sub">从品牌定位、版权体系到社区生态，解释这个视频品牌平台为什么值得信赖。</div>
+        </div>
+      </div>
+      <div class="parse-grid">
+        <div>
+          <h3>一、品牌定位：电视剧为核心的高清正版视频平台</h3>
+          <p>波波影视自成立起就把重心放在剧集内容上。我们把“免费观看电视剧”理解为一种长期承诺：不是靠短期的内容堆砌换取流量，而是用稳定的正版授权、清晰的分类体系与持续的运营节奏，让用户打开页面就知道今天该看什么。平台目前收录的正版剧集覆盖都市、悬疑、年代、家庭、行业等多个品类，每一部上线内容都经过选片团队的审看，标注完整的分集信息与播放提示，减少用户在选择上的时间成本。</p>
+          <p>作为一个强调品质与口碑的官方网站，我们对画质有明确要求：正片尽量提供高清版本，字幕、音轨与画面比例统一整理，移动端与桌面端都能获得完整的观看体验。企业团队同时维护着一套内容更新日历，热门剧集按周更新，冷门佳作也会被系统性地重新编排进入专题，避免优秀内容被淹没。</p>
+
+          <h3>二、内容生态：创作者、专题与社区的三角结构</h3>
+          <p>波波影视的内容生态由三方构成。第一是正版剧集库，构成平台的骨架；第二是创作者内容，涵盖剧评解析、幕后记录、教程干货与短片创作，为剧集提供延展视角；第三是社区讨论，用户可以在评论与专题下留下自己的观后感。三者互相支撑：剧集带来用户，创作者提供解读，社区沉淀口碑，最终形成可持续运营的闭环。</p>
+          <p>在创作者侧，我们保持开放与包容的态度，定期开放投稿与报名通道，提供清晰的创作指引和推荐位机制。行业领先的不只是播放量，更是内容被认真对待的方式——每条投稿都会收到反馈，每一个专题策划都会提前公布更新状态。对品牌合作方，我们提供可追踪的内容合作方案，帮助合作内容以自然的方式进入社区，而非突兀地打断观看。</p>
+
+          <h3>三、观看体验：从搜索到收藏的完整链路</h3>
+          <p>打开波波影视的首页，用户可以从导航直接进入剧集、专题、创作者与口碑板块；搜索框支持剧名、创作者与专题关键词的模糊匹配，输入时会即时给出候选提示。进入剧集页后，分集列表、简介与相关推荐保持在同一视觉层级，重点内容使用封面图，其余采用文字条目，减少不必要的图片加载。喜欢的内容可以点赞、收藏或复制链接分享给朋友，收藏状态会被记录，方便下次继续观看。</p>
+          <p>我们特别重视真实与温暖的使用感受：不设置复杂的任务体系，不用弹窗反复打扰，重要更新以公告条形式集中呈现。对于家庭用户与长时间观看的用户，播放页提供清晰的字幕与合适的对比度，夜间模式下的界面也保持足够的可读性。这些细节并不显眼，却构成了一个值得信赖的官方网站应有的样子。</p>
+
+          <h3>四、深耕与成长：一个持续运营的影视品牌</h3>
+          <p>波波影视的团队规模不大，但分工明确：选片、版权、内容运营、创作者关系与技术支持各自独立又密切协作。我们相信深耕垂直领域比盲目扩张更重要，因此在剧集品类上持续加码，同时谨慎地拓展短片与纪录内容。每季度我们会复盘用户评论与播放数据，把反馈落实到下一次专题策划与剧集采购中。</p>
+          <p>成长不是单方面的。平台的每一次改版、每一个新专题，都希望与用户和创作者共同完成。品牌故事里写的“陪伴”，落到具体处就是：一部剧更新时你在，一个创作者被看见时你在，社区里有人认真写下观后感时你也还在。这种长期的默契，是波波影视作为用户首选的底气。</p>
+        </div>
+
+        <aside>
+          <div class="aside-card">
+            <h3>内容结构速览</h3>
+            <div class="bar-row">
+              <div class="lab"><span>正版剧集</span><span>占比 46%</span></div>
+              <div class="bar"><i style="width:46%"></i></div>
+            </div>
+            <div class="bar-row">
+              <div class="lab"><span>创作者短片</span><span>占比 24%</span></div>
+              <div class="bar"><i style="width:24%"></i></div>
+            </div>
+            <div class="bar-row">
+              <div class="lab"><span>专题与访谈</span><span>占比 18%</span></div>
+              <div class="bar"><i style="width:18%"></i></div>
+            </div>
+            <div class="bar-row">
+              <div class="lab"><span>社区讨论</span><span>占比 12%</span></div>
+              <div class="bar"><i style="width:12%"></i></div>
+            </div>
+            <div class="note">数据来自平台内容盘点，每季度更新一次，用于说明内容生态的构成比例。</div>
+          </div>
+          <div class="aside-card" style="margin-top:18px;">
+            <h3>观看小贴士</h3>
+            <p style="font-size:13px;color:var(--muted);margin:0 0 8px;">· 使用搜索框可快速定位剧名与创作者</p>
+            <p style="font-size:13px;color:var(--muted);margin:0 0 8px;">· 收藏后可在个人列表继续观看</p>
+            <p style="font-size:13px;color:var(--muted);margin:0;">· 专题页会标注更新状态与集数</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题企划 -->
+  <section class="sec" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">SERIES</div>
+          <h2>专题企划：围绕电视剧展开的多元内容</h2>
+          <div class="sub">每个专题由编辑与创作者共同策划，标注更新状态与内容条目，方便你按兴趣追踪。</div>
+        </div>
+      </div>
+      <div class="topic-grid">
+        <article class="topic">
+          <span class="status live">更新中 · 第 6 期</span>
+          <h3>城市漫游计划</h3>
+          <p>以城市为舞台，拍摄街头日常、老店与人情故事，为都市剧集提供真实的在地素材。</p>
+          <ul>
+            <li>《烟火人间》第 1 集：凌晨四点的早餐铺 <small>· 86.2 万播放</small></li>
+            <li>《巷口理发店》十分钟纪录 <small>· 24.1 万播放</small></li>
+            <li>《地铁末班车》影像随笔 <small>· 17.8 万播放</small></li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="status">已完结 · 共 5 期</span>
+          <h3>幕后灯：剧组的一天</h3>
+          <p>走进原创剧集的拍摄现场，记录美术、灯光与场记的真实工作节奏，呈现创作幕后。</p>
+          <ul>
+            <li>《美术组如何搭出一条老街》 <small>· 27.9 万播放</small></li>
+            <li>《灯光师的十二小时》 <small>· 21.3 万播放</small></li>
+            <li>《场记手册里的一百个细节》 <small>· 15.6 万播放</small></li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="status">筹备中 · 开放报名</span>
+          <h3>新锐短剧扶持企划</h3>
+          <p>面向独立创作者的短剧孵化项目，提供拍摄场地、后期支持与官方发布位，鼓励多元表达。</p>
+          <ul>
+            <li>第 6 期报名通道已开启 <small>· 截止 12 月下旬</small></li>
+            <li>往期作品《回南天》合集 <small>· 33.4 万播放</small></li>
+            <li>创作者访谈：从剧本到成片 <small>· 12.9 万播放</small></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作者作者矩阵 -->
+  <section class="sec sec-alt" id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">CREATORS</div>
+          <h2>创作者矩阵：让电视剧被更多人读懂</h2>
+          <div class="sub">平台长期合作的内容创作者，覆盖剧评、幕后、教程与城市记录等方向。</div>
+        </div>
+        <button class="more" type="button" data-modal="submitModal" style="background:none;">申请成为创作者 →</button>
+      </div>
+      <div class="authors">
+        <article class="author">
+          <div class="avatar a1">陆</div>
+          <div class="author-body">
+            <h3>陆行舟</h3>
+            <div class="field">剧集导演 / 悬疑叙事</div>
+            <p>执导《长夜回声》等原创剧集，擅长在克制的镜头里铺陈情绪。喜欢与观众讨论剧本结构，也愿意分享拍摄现场的失误与修正。</p>
+            <div class="nums"><span>作品 18</span><span>粉丝 42.6 万</span></div>
+            <button class="link" type="button" data-author="陆行舟：执导《长夜回声》等原创剧集，专注悬疑叙事与实景拍摄。">查看简介</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar a2">岚</div>
+          <div class="author-body">
+            <h3>剪影阿岚</h3>
+            <div class="field">剪辑教程 / 实用技巧</div>
+            <p>从广告剪辑转做内容创作，专注把复杂的剪辑方法拆成可操作的步骤。她的教程常被观众当作入门参考，语速快、信息密度高。</p>
+            <div class="nums"><span>作品 64</span><span>粉丝 31.2 万</span></div>
+            <button class="link" type="button" data-author="剪影阿岚：剪辑教程创作者，把复杂方法拆成可操作步骤，语言直接。">查看简介</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar a3">周</div>
+          <div class="author-body">
+            <h3>周末放映室</h3>
+            <div class="field">深度测评 / 文化访谈</div>
+            <p>由两位影评人共同运营，习惯从文本与时代背景切入剧集。更新不快，但每期都做足功课，评论区常演变成小型讨论会。</p>
+            <div class="nums"><span>作品 37</span><span>粉丝 26.8 万</span></div>
+            <button class="link" type="button" data-author="周末放映室：两位影评人共同运营，专注剧集文本与时代背景的深度解读。">查看简介</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar a4">林</div>
+          <div class="author-body">
+            <h3>林间取景</h3>
+            <div class="field">城市探索 / 在地文化</div>
+            <p>带着相机在城市里散步的人，拍早餐铺、旧书店与末班车。作品节奏舒缓，被用户形容为“看完想出门走走”的影像。</p>
+            <div class="nums"><span>作品 52</span><span>粉丝 38.4 万</span></div>
+            <button class="link" type="button" data-author="林间取景：城市探索创作者，记录早餐铺、旧书店与末班车，节奏舒缓。">查看简介</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户评价：评分摘要 + 双列短评 -->
+  <section class="sec" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">REVIEWS</div>
+          <h2>用户口碑：真实观看后的评价</h2>
+          <div class="sub">来自社区的真实短评，涵盖画质、更新节奏、内容选择与使用体验等不同维度。</div>
+        </div>
+      </div>
+
+      <div class="score-sum">
+        <div class="score-big">
+          <b>4.8</b>
+          <span>综合评分 / 5.0</span>
+        </div>
+        <div class="score-item">
+          <span>剧集丰富度 4.9</span>
+          <div class="bar"><i style="width:98%"></i></div>
+        </div>
+        <div class="score-item">
+          <span>画质与播放 4.7</span>
+          <div class="bar"><i style="width:94%"></i></div>
+        </div>
+        <div class="score-item">
+          <span>社区氛围 4.8</span>
+          <div class="bar"><i style="width:96%"></i></div>
+        </div>
+      </div>
+
+      <div class="cmt-grid">
+        <article class="cmt">
+          <div class="avatar a2">阿</div>
+          <div>
+            <h4>阿榆</h4>
+            <div class="stars">★★★★★</div>
+            <p>从《长夜回声》开始用波波影视，分集信息写得很清楚，不用反复点开确认看到第几集，这点特别省心。</p>
+            <div class="time">2026-11-26</div>
+          </div>
+        </article>
+        <article class="cmt">
+          <div class="avatar a1">南</div>
+          <div>
+            <h4>南方有雨</h4>
+            <div class="stars">★★★★★</div>
+            <p>画质稳定，夜间看也不刺眼。最满意的是专题策划，很多冷门老剧是被专题推到我面前的。</p>
+            <div class="time">2026-11-23</div>
+          </div>
+        </article>
+        <article class="cmt">
+          <div class="avatar a3">苏</div>
+          <div>
+            <h4>苏打水没气</h4>
+            <div class="stars">★★★★☆</div>
+            <p>评论区比想象中理性，大家真的在讨论剧情。就是希望更新提醒再及时一点，有时候要自己刷。</p>
+            <div class="time">2026-11-20</div>
+          </div>
+        </article>
+        <article class="cmt">
+          <div class="avatar a4">林</div>
+          <div>
+            <h4>林深见鹿</h4>
+            <div class="stars">★★★★★</div>
+            <p>收藏夹跨设备能同步，周末在平板看，通勤用手机接着看，体验很顺。搜索也挺准，剧名记得一半也能搜到。</p>
+            <div class="time">2026-11-18</div>
+          </div>
+        </article>
+        <article class="cmt">
+          <div class="avatar a1">老</div>
+          <div>
+            <h4>老周看剧</h4>
+            <div class="stars">★★★★☆</div>
+            <p>作为一名从业者，能看出平台在版权上是认真做的，片单没有乱七八糟的拼接内容，这点值得信赖。</p>
+            <div class="time">2026-11-15</div>
+          </div>
+        </article>
+        <article class="cmt">
+          <div class="avatar a2">小</div>
+          <div>
+            <h4>小满不忙</h4>
+            <div class="stars">★★★★★</div>
+            <p>创作者的教程很有用，跟着《剪辑手记》学了几招，自己拍的旅行短片终于不晃了，感谢平台把内容整理得这么清楚。</p>
+            <div class="time">2026-11-12</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 图文索引 -->
+  <section class="sec sec-alt" id="index">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">INDEX</div>
+          <h2>精品内容索引：本期值得回看的三个方向</h2>
+          <div class="sub">以图文索引的方式整理平台近期精品内容，每组配图一张，其余为文字摘要。</div>
+        </div>
+      </div>
+      <div class="index-grid">
+        <article class="idx-card">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23f3efe8'/%3E%3Crect x='40' y='40' width='180' height='14' rx='7' fill='%23c32227' opacity='.75'/%3E%3Crect x='40' y='70' width='300' height='9' rx='4' fill='%23908a80' opacity='.6'/%3E%3Crect x='40' y='90' width='250' height='9' rx='4' fill='%23908a80' opacity='.45'/%3E%3Crect x='40' y='130' width='120' height='90' rx='8' fill='%23e5484d' opacity='.18'/%3E%3Crect x='180' y='130' width='120' height='90' rx='8' fill='%232f8a5e' opacity='.2'/%3E%3Crect x='320' y='130' width='120' height='90' rx='8' fill='%233f7bd9' opacity='.18'/%3E%3Ccircle cx='400' cy='60' r='34' fill='%23e5484d' opacity='.3'/%3E%3C/svg%3E" alt="精品内容索引配图，展示剧集、短片与教程三个内容方向" width="480" height="270">
+          <div>
+            <h3>三个方向，一次看全</h3>
+            <p>从正版剧集到创作者短片，再到剪辑教程，按兴趣选择你的观看入口。</p>
+          </div>
+        </article>
+        <article class="idx-card">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%231b2029'/%3E%3Cpath d='M0 210 Q120 140 240 190 T480 160 L480 270 L0 270 Z' fill='%23e5484d' opacity='.28'/%3E%3Cpath d='M0 240 Q140 190 260 220 T480 200 L480 270 L0 270 Z' fill='%23f0915a' opacity='.25'/%3E%3Ccircle cx='120' cy='80' r='44' fill='%23f2e8d5' opacity='.18'/%3E%3Crect x='210' y='70' width='160' height='12' rx='6' fill='%23f2e8d5' opacity='.4'/%3E%3Crect x='210' y='94' width='110' height='10' rx='5' fill='%23f2e8d5' opacity='.24'/%3E%3C/svg%3E" alt="城市影像内容索引配图，夜色与街景的抽象构图" width="480" height="270">
+          <div>
+            <h3>城市影像合集</h3>
+            <p>早餐铺、旧书店、地铁末班车，组成了这座城市最真实的日常切片。</p>
+          </div>
+        </article>
+        <article class="idx-card">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23eef2f6'/%3E%3Crect x='36' y='36' width='408' height='198' rx='10' fill='%23ffffff'/%3E%3Crect x='60' y='60' width='90' height='60' rx='6' fill='%233f7bd9' opacity='.25'/%3E%3Crect x='168' y='60' width='90' height='60' rx='6' fill='%237b5cd6' opacity='.22'/%3E%3Crect x='276' y='60' width='90' height='60' rx='6' fill='%23e5484d' opacity='.2'/%3E%3Crect x='384' y='60' width='36' height='60' rx='6' fill='%232f8a5e' opacity='.2'/%3E%3Crect x='60' y='140' width='300' height='10' rx='5' fill='%2390a0b3' opacity='.45'/%3E%3Crect x='60' y='164' width='220' height='10' rx='5' fill='%2390a0b3' opacity='.3'/%3E%3C/svg%3E" alt="创作者幕后内容索引配图，工作台与素材面板的抽象示意" width="480" height="270">
+          <div>
+            <h3>幕后与教程</h3>
+            <p>从剧本围读到后期调色，创作者把过程摊开给你看，也把方法留下来。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 辅助区：企业动态 + FAQ + 合作品牌 -->
+  <section class="sec" id="aux">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">SUPPORT</div>
+          <h2>企业动态、常见问题与合作伙伴</h2>
+          <div class="sub">了解波波影视的最新进展，也可以在这里找到投稿、联系与常见问题的答案。</div>
+        </div>
+      </div>
+      <div class="aux-grid">
+        <div class="aux-card">
+          <h3>企业动态</h3>
+          <ul class="news">
+            <li>
+              <h4>《长夜回声》全 24 集高清正版上线</h4>
+              <p>原创悬疑剧集在平台官方发布，同步开放专题页与幕后花絮。</p>
+              <time>2026-11-28</time>
+            </li>
+            <li>
+              <h4>创作者激励计划第 6 期开放报名</h4>
+              <p>本期新增短剧扶持方向，提供拍摄场地与后期支持。</p>
+              <time>2026-11-24</time>
+            </li>
+            <li>
+              <h4>「城市漫游」短片征集正式启动</h4>
+              <p>面向所有用户开放，优秀作品将进入首页专题推荐。</p>
+              <time>2026-11-19</time>
+            </li>
+            <li>
+              <h4>播放页字幕与夜间模式优化完成</h4>
+              <p>提升长时段观看的舒适度，移动端同步生效。</p>
+              <time>2026-11-11</time>
+            </li>
+          </ul>
+        </div>
+
+        <div class="aux-card">
+          <h3>常见问题</h3>
+          <details open>
+            <summary>免费观看电视剧需要注册吗？</summary>
+            <p>浏览剧集与观看正片无需注册；收藏、评论与投稿需要登录账号，方便同步你的观看记录。</p>
+          </details>
+          <details>
+            <summary>剧集是正版高清吗？</summary>
+            <p>平台以正版授权内容为主，正片尽量提供高清版本，并在剧集页标注清晰的分集与更新信息。</p>
+          </details>
+          <details>
+            <summary>更新节奏是怎样的？</summary>
+            <p>热门剧集按周更新，具体时间写在剧集页；专题企划会标注更新状态与期数。</p>
+          </details>
+          <details>
+            <summary>如何成为创作者并投稿？</summary>
+            <p>点击页面中的投稿入口填写基本信息，运营团队会在数个工作日内给出反馈与改进建议。</p>
+          </details>
+          <details>
+            <summary>可以在哪里反馈问题？</summary>
+            <p>通过页脚的反馈入口或社区评论留言，我们会对播放、字幕与界面问题逐条记录。</p>
+          </details>
+          <details>
+            <summary>支持跨设备继续观看吗？</summary>
+            <p>登录后收藏与观看记录会同步，手机、平板与桌面端可无缝衔接。</p>
+          </details>
+        </div>
+
+        <div class="aux-card">
+          <h3>合作伙伴</h3>
+          <div class="partners">
+            <div class="partner"><i></i>光年影业</div>
+            <div class="partner"><i></i>南岸制作</div>
+            <div class="partner"><i></i>青野工作室</div>
+            <div class="partner"><i></i>拾光文化</div>
+            <div class="partner"><i></i>海岬影像</div>
+            <div class="partner"><i></i>木木后期</div>
+          </div>
+          <p class="submit-line">希望与我们合作？欢迎通过投稿入口留下联系方式和合作方向，品牌合作与内容共创均可沟通。</p>
+          <button class="btn btn-primary" type="button" data-modal="submitModal" style="margin-top:14px;">联系与投稿</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="mark">波</span>波波<em>影视</em></div>
+        <p>波波影视官方网站，专注免费观看电视剧的高清正版视频品牌平台，持续运营内容生态，与创作者共同成长。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容</h4>
+        <a href="#videos">剧集精选</a>
+        <a href="#topics">专题企划</a>
+        <a href="#index">精品内容</a>
+        <a href="#authors">创作者矩阵</a>
+      </div>
+      <div class="foot-col">
+        <h4>关于</h4>
+        <a href="#parse">平台解读</a>
+        <a href="#reviews">用户口碑</a>
+        <a href="#aux">企业动态</a>
+        <a href="#aux">常见问题</a>
+      </div>
+      <div class="foot-col">
+        <h4>参与</h4>
+        <a href="#aux">创作者投稿</a>
+        <a href="#aux">合作联系</a>
+        <a href="#aux">问题反馈</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 波波影视 BOBO MEDIA · 官方网站 · 版权所有</span>
+      <span>持续运营中 · 正版内容 · 用户至上 · 备案信息仅作示意</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast">已完成</div>
+
+<div class="modal-mask" id="authorModal">
+  <div class="modal">
+    <button class="close" type="button" data-close>×</button>
+    <h3>创作者简介</h3>
+    <p id="authorText"></p>
+  </div>
+</div>
+
+<div class="modal-mask" id="submitModal">
+  <div class="modal">
+    <button class="close" type="button" data-close>×</button>
+    <h3>投稿与合作</h3>
+    <p>填写基本信息，运营团队会在数个工作日内与你联系。品牌合作请在内容中说明方向。</p>
+    <label for="subName">称呼</label>
+    <input id="subName" type="text" placeholder="如何称呼你">
+    <label for="subContact">联系方式</label>
+    <input id="subContact" type="text" placeholder="邮箱或常用联系方式">
+    <label for="subNote">内容方向</label>
+    <textarea id="subNote" placeholder="例如：剧评解析 / 城市短片 / 品牌合作"></textarea>
+    <button class="btn btn-primary" type="button" id="submitSend">提交</button>
+  </div>
+</div>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var panel = document.getElementById('mobilePanel');
+  if(burger && panel){
+    burger.addEventListener('click', function(){
+      panel.classList.toggle('open');
+    });
+    panel.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){ panel.classList.remove('open'); });
+    });
+  }
+
+  /* 搜索提示 */
+  var input = document.getElementById('searchInput');
+  var btn = document.getElementById('searchBtn');
+  var tip = document.getElementById('searchTip');
+  var pool = ['长夜回声','烟火人间','剪辑手记','老片重看','幕后灯','城市漫游计划','剪影阿岚','周末放映室'];
+
+  function renderTip(q){
+    if(!q){ tip.classList.remove('show'); tip.innerHTML=''; return; }
+    var hits = pool.filter(function(x){ return x.indexOf(q) > -1; });
+    if(hits.length === 0){ hits = ['暂无匹配，试试“长夜回声”或“城市漫游”']; }
+    tip.innerHTML = hits.map(function(h){ return '<span>'+h+'</span>'; }).join('');
+    tip.classList.add('show');
+  }
+  if(input){
+    input.addEventListener('input', function(){ renderTip(input.value.trim()); });
+    input.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+    });
+  }
+  if(btn){ btn.addEventListener('click', doSearch); }
+  function doSearch(){
+    var q = input ? input.value.trim() : '';
+    if(!q){ showToast('请输入剧名、创作者或专题关键词'); return; }
+    var hit = pool.filter(function(x){ return x.indexOf(q) > -1; });
+    if(hit.length){ showToast('找到相关内容：' + hit[0]); }
+    else { showToast('暂未找到“' + q + '”，可浏览精选剧集'); }
+    tip.classList.remove('show');
+  }
+  document.addEventListener('click', function(e){
+    if(tip && !tip.contains(e.target) && e.target !== input){
+      tip.classList.remove('show');
+    }
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('[data-like]').forEach(function(el){
+    var countEl = el.querySelector('b');
+    var base = 18000;
+    el.addEventListener('click', function(){
+      var on = el.classList.toggle('on');
+      var v = on ? base + 1 : base;
+      el.innerHTML = (on ? '♥' : '♡') + ' 点赞 <b>' + (v/10000).toFixed(1) + '万</b>';
+      showToast(on ? '已点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('[data-fav]').forEach(function(el){
+    el.addEventListener('click', function(){
+      var on = el.classList.toggle('on');
+      el.innerHTML = on ? '♥ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，可随时回看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('[data-copy]').forEach(function(el){
+    el.addEventListener('click', function(){
+      var text = '波波影视 · 高清正版剧集推荐';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('链接已复制，可分享给朋友');
+        }).catch(function(){
+          showToast('复制失败，请手动选择内容');
+        });
+      } else {
+        showToast('链接已复制，可分享给朋友');
+      }
+    });
+  });
+
+  /* 弹窗 */
+  var authorModal = document.getElementById('authorModal');
+  var authorText = document.getElementById('authorText');
+  document.querySelectorAll('[data-author]').forEach(function(el){
+    el.addEventListener('click', function(){
+      authorText.textContent = el.getAttribute('data-author');
+      authorModal.classList.add('show');
+    });
+  });
+
+  var submitModal = document.getElementById('submitModal');
+  document.querySelectorAll('[data-modal]').forEach(function(el){
+    el.addEventListener('click', function(){
+      var id = el.getAttribute('data-modal');
+      var m = document.getElementById(id);
+      if(m){ m.classList.add('show'); }
+    });
+  });
+  document.querySelectorAll('[data-close]').forEach(function(el){
+    el.addEventListener('click', function(){
+      var m = el.closest('.modal-mask');
+      if(m){ m.classList.remove('show'); }
+    });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m){ m.classList.remove('show'); }
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(function(m){ m.classList.remove('show'); });
+    }
+  });
+
+  var send = document.getElementById('submitSend');
+  if(send){
+    send.addEventListener('click', function(){
+      var name = document.getElementById('subName').value.trim();
+      var contact = document.getElementById('subContact').value.trim();
+      if(!name || !contact){
+        showToast('请填写称呼和联系方式');
+        return;
+      }
+      submitModal.classList.remove('show');
+      showToast('已提交，我们会尽快与你联系');
+      document.getElementById('subName').value = '';
+      document.getElementById('subContact').value = '';
+      document.getElementById('subNote').value = '';
+    });
+  }
+
+  /* 数字滚动 */
+  var nums = document.querySelectorAll('[data-count]');
+  var done = false;
+  function runCount(){
+    if(done) return;
+    var trigger = document.querySelector('.stats');
+    if(!trigger) return;
+    var rect = trigger.getBoundingClientRect();
+    if(rect.top < window.innerHeight - 40){
+      done = true;
+      nums.forEach(function(el){
+        var target = parseInt(el.getAttribute('data-count'), 10);
+        var cur = 0;
+        var step = Math.max(1, Math.round(target / 40));
+        var t = setInterval(function(){
+          cur += step;
+          if(cur >= target){ cur = target; clearInterval(t); }
+          el.textContent = target > 10000 ? (cur/10000).toFixed(1) + '万' : cur;
+        }, 26);
+      });
+    }
+  }
+  window.addEventListener('scroll', runCount, {passive:true});
+  runCount();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+            </html>
